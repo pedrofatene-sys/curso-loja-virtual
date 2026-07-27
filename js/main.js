@@ -1,8 +1,8 @@
 // Lista de vídeos do YouTube (IDs extraídos das URLs)
 const channels = [
-    { id: 'LakjhD7SWRE', name: 'aula - 01' },
-    { id: 'e8dQeAIUIs8', name: 'aula - 02' },
-    { id: 'NBUJHxwthHA', name: 'aula - 03' }
+    { id: 'ZcQ5WDUUB0o', name: 'Curso GRÁTIS de Loja Virtual com WooCommerce + WordPress' },
+    { id: 'FLvXgpSs2og', name: 'Primeiros passos - Curso de Loja Virtual com WordPress + WooCommerce' },
+    { id: 'P15iFDx64T4', name: 'Instalando o WooCommerce' }
 ];
 
 // Estado atual
