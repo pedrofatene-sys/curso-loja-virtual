@@ -2,7 +2,17 @@
 const channels = [
     { id: 'ZcQ5WDUUB0o', name: 'Curso GRÁTIS de Loja Virtual com WooCommerce + WordPress' },
     { id: 'FLvXgpSs2og', name: 'Primeiros passos - Curso de Loja Virtual com WordPress + WooCommerce' },
-    { id: 'P15iFDx64T4', name: 'Instalando o WooCommerce' }
+    { id: 'P15iFDx64T4', name: 'Instalando o WooCommerce' },
+    { id: 'QfHYDjmxB08', name: 'Configuração Geral (Parte 1)' },
+    { id: 'vrA9Kws8qD8', name: 'Configuração Geral (Parte 2)' },
+    { id: 'pRbgJM4TO3g', name: 'Configurando Entregas no Brasil' },
+    { id: 'MxY2lUxyQvc', name: 'Entregas por bairro para comércio local' },
+    { id: 'fiQV_s_5dYM', name: 'Classes de Entrega' },
+    { id: 'UQkS9SjulkI', name: 'Pagamentos' },
+    { id: 'l_q9XN0ypBE', name: 'E-mails personalizados' },
+    { id: 'liMfVoblQEI', name: 'Personalização do Astra' },
+    { id: '_o9eSO2ETto', name: 'Branding' },
+    { id: '0sum6gFVJg4', name: 'Variações Avançadas' },
 ];
 
 // Estado atual
