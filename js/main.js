@@ -13,6 +13,28 @@ const channels = [
     { id: 'liMfVoblQEI', name: 'Personalização do Astra' },
     { id: '_o9eSO2ETto', name: 'Branding' },
     { id: '0sum6gFVJg4', name: 'Variações Avançadas' },
+    { id: 'YRakYQbzVY4', name: 'Taxonomia' },
+    { id: '_AR99JJedF8', name: 'Estrutura dos Produtos' },
+    { id: 'lEYfz9YRNB8', name: 'Cadastro de produto simples' },
+    { id: '_iTTcVEiyW4', name: 'Produtos com Variações' },
+    { id: 'E0K6mAhxSkU', name: 'Outros tipos de produtos' },
+    { id: '9U7b3EcOT5E', name: 'Cupons de Desconto' },
+    { id: '4-myRubY0ZU', name: 'Pedidos e Relatórios' },
+    { id: 'aYyAsg17y3U', name: 'Aviso importante - Microthemer' },
+    { id: 'uot65bOvBaw', name: 'Layout do topo da loja (parte 1)' },
+    { id: 'IbQTcqrtc7w', name: 'Layout do topo da loja (parte 2)' },
+    { id: '1nKlWJF06Lk', name: 'Destaque da página principal' },
+    { id: 'IfIXljuyj2E', name: 'Destaques de categoria' },
+    { id: '8EzMlPZY-Oo', name: 'Produtos na Home' },
+    { id: 'JtlhxtYdKK8', name: 'Rodapé da Loja' },
+    { id: 'gnVwTTEnkns', name: 'Lista de Desejos' },
+    { id: 'l99E1Giarq4', name: 'Painel do Cliente (parte 1)' },
+    { id: 'nyN6VgesT9w', name: 'Painel do Cliente (parte 2)' },
+    { id: 'lt05V1lvqDA', name: 'Painel do Cliente (parte 3)' },
+    { id: 'EWXJsq-MTn8', name: 'Criando uma loja responsiva' },
+    { id: 'tm_f7OBOdv0', name: 'Páginas Internas' },
+    { id: 'APqFj-v1Hfo', name: 'EXCLUSIVO: Checklist completo para lojas' },
+    { id: 'XfyUHd_cWQo', name: 'im do módulo - Certificados liberados' }
 ];
 
 // Estado atual
