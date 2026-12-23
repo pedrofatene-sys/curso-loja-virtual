@@ -34,7 +34,7 @@ const channels = [
     { id: 'EWXJsq-MTn8', name: 'Criando uma loja responsiva' },
     { id: 'tm_f7OBOdv0', name: 'Páginas Internas' },
     { id: 'APqFj-v1Hfo', name: 'EXCLUSIVO: Checklist completo para lojas' },
-    { id: 'XfyUHd_cWQo', name: 'im do módulo - Certificados liberados' }
+    { id: 'XfyUHd_cWQo', name: 'Fim do módulo - Certificados liberados' }
 ];
 
 // Estado atual
